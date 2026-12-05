@@ -1,0 +1,1 @@
+[Comparing Chrome tab snoozers](https://github.com/Oshyan/snoozer/wiki/Comparing-Chrome-tab-snoozers) covers free and paid options, available source code, repeat schedules, and what happens when a whole window wakes.
